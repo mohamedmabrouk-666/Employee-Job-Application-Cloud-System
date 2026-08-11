@@ -46,8 +46,8 @@ mysql \
     --host="$DB_HOST" \
     --user="$DB_USER" \
     --password="$DB_PASSWORD" \
-    --protocol=tcp < "$APP_DIR/database/schema.sql"
+    --protocol=tcp < "$REPO_DIR/database/schema.sql"
 
 # Run Flask application
-cd "$APP_DIR/app"
+cd "$REPO_DIR/app"
 "$REPO_DIR/venv/bin/python" app.py
